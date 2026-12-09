@@ -4,13 +4,13 @@ import numpy as np
 import pandas as pd
 import pytest
 
+from src.genetic_algorithm import genetic_algorithm, order_crossover
 from src.problem import (
-    create_distance_matrix,
     calculate_route_distance,
+    create_distance_matrix,
     is_valid_route,
 )
 from src.simulated_annealing import simulated_annealing, two_opt
-from src.genetic_algorithm import genetic_algorithm, order_crossover
 
 
 @pytest.fixture

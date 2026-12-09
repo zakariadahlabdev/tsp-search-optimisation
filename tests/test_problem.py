@@ -13,29 +13,17 @@ from src.problem import (
 
 
 def test_distance_matrix():
-    cities = pd.DataFrame({
-        "City": ["A", "B", "C"],
-        "X": [0, 3, 3],
-        "Y": [0, 0, 4]
-    })
+    cities = pd.DataFrame({"City": ["A", "B", "C"], "X": [0, 3, 3], "Y": [0, 0, 4]})
 
     matrix = create_distance_matrix(cities)
 
-    expected = np.array([
-        [0, 3, 5],
-        [3, 0, 4],
-        [5, 4, 0]
-    ])
+    expected = np.array([[0, 3, 5], [3, 0, 4], [5, 4, 0]])
 
     np.testing.assert_allclose(matrix, expected)
 
 
 def test_route_distance():
-    matrix = np.array([
-        [0, 3, 5],
-        [3, 0, 4],
-        [5, 4, 0]
-    ])
+    matrix = np.array([[0, 3, 5], [3, 0, 4], [5, 4, 0]])
 
     route = np.array([0, 1, 2])
 

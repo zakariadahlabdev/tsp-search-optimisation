@@ -34,18 +34,12 @@ def create_distance_matrix(cities: pd.DataFrame) -> np.ndarray:
     """Calculate pairwise Euclidean distances between cities."""
     coordinates = cities[["X", "Y"]].to_numpy(dtype=float)
 
-    differences = (
-        coordinates[:, np.newaxis, :]
-        - coordinates[np.newaxis, :, :]
-    )
+    differences = coordinates[:, np.newaxis, :] - coordinates[np.newaxis, :, :]
 
     return np.linalg.norm(differences, axis=2)
 
 
-def generate_random_route(
-    num_cities: int,
-    rng: np.random.Generator
-) -> np.ndarray:
+def generate_random_route(num_cities: int, rng: np.random.Generator) -> np.ndarray:
     """Generate a random permutation of city indices."""
     return rng.permutation(num_cities)
 
@@ -58,19 +52,12 @@ def is_valid_route(route: np.ndarray, num_cities: int) -> bool:
         route.ndim == 1
         and np.issubdtype(route.dtype, np.integer)
         and len(route) == num_cities
-        and np.array_equal(
-            np.sort(route), np.arange(num_cities)
-        )
+        and np.array_equal(np.sort(route), np.arange(num_cities))
     )
 
 
-def calculate_route_distance(
-    route: np.ndarray,
-    distance_matrix: np.ndarray
-) -> float:
+def calculate_route_distance(route: np.ndarray, distance_matrix: np.ndarray) -> float:
     """Calculate the total distance of a closed TSP route."""
     next_cities = np.roll(route, -1)
 
-    return float(
-        distance_matrix[route, next_cities].sum()
-    )
+    return float(distance_matrix[route, next_cities].sum())
