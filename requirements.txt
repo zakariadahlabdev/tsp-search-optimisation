@@ -1,0 +1,17 @@
+# Numerical computation and data processing
+numpy
+pandas
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Statistical analysis
+scipy
+
+# Jupyter notebook execution
+ipykernel
+
+# Testing and code quality
+pytest
+ruff

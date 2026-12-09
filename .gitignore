@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and linting caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local IDE configuration
+.vscode/
+
+# Environment variables and sensitive information
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary environment test notebook
+notebooks/setup_test.ipynb
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# University-provided dataset: redistribution rights unverified
+data/cities.csv
