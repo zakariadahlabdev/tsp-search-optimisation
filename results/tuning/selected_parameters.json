@@ -1,0 +1,12 @@
+{
+    "SA": {
+        "initial_temperature": 100.0,
+        "cooling_rate": 0.9995
+    },
+    "GA": {
+        "population_size": 50,
+        "mutation_rate": 0.4,
+        "crossover_rate": 0.8,
+        "tournament_size": 3
+    }
+}
