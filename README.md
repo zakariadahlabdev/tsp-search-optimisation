@@ -365,11 +365,7 @@ GA showed stronger initial convergence, but SA achieved better final performance
 
 This investigation demonstrates the importance of parameter selection, controlled experimentation and statistical evaluation when comparing stochastic optimisation algorithms.
 
-## 13. AI Acknowledgement
 
-Generative AI was used to support algorithm implementation, learning, Jupyter Notebook organisation, visualisation, testing, debugging and documentation.
-
-Experimental measurements were obtained by executing the implemented algorithms.
 
 ## 14. Academic Context
 
